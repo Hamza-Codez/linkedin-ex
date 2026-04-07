@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+playwright
+beautifulsoup4
+lxml
+slowapi
+pydantic
+dnspython
